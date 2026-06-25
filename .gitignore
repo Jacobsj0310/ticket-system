@@ -1,0 +1,20 @@
+# Compiled binaries
+/ticket-system
+*.exe
+*.test
+*.prof
+
+# Local configuration & secrets
+.env
+
+# Local SQLite databases
+/db/
+*.db
+*.db-journal
+*.db-wal
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
