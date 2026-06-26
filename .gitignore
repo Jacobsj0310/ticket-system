@@ -18,3 +18,7 @@
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Go distribution cache and directories
+go_temp/
+go.zip
