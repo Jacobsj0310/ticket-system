@@ -120,6 +120,6 @@ curl -X PATCH -H "Authorization: Bearer <YOUR_JWT_TOKEN>" \
 
 ## Deployment Information
 
-- **GitHub Repository**: `[GITHUB_REPO_URL]`
+- **GitHub Repository**: [https://github.com/Jacobsj0310/ticket-system](https://github.com/Jacobsj0310/ticket-system)
 - **Deployed Application URL**: `[DEPLOYED_URL]`
 - **Public Health Check URL**: `[DEPLOYED_URL]/health`
