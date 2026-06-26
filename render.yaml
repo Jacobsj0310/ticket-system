@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ticket-system
+    runtime: docker
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: JWT_SECRET
+        value: "supersecretjwtkeychangeinproduction"
+      - key: DATABASE_URL
+        value: "db/tickets.db"
